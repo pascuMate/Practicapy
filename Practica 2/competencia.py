@@ -72,7 +72,7 @@ for ronda in rounds:
         for juez in jueces: 
             puntajeParticipante += jueces[juez]
 
-        print(ronda["theme"], participante, puntajeParticipante)
+       
 
 
         if participante not in tablaPosiciones: 
