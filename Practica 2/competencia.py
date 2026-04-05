@@ -1,4 +1,4 @@
-rounds = rounds = [
+rounds = [
 {
     'theme': 'Entrada',
     'scores': {
